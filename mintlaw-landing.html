@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mint Law PC — Ontario Expropriation Lawyers</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #fff; color: #111; }
+
+  /* NAV */
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 48px;
+    border-bottom: 1px solid #d0ede3;
+    background: #fff;
+  }
+  .nav-logo { height: 60px; width: auto; display: block; }
+  .nav-contact { font-size: 13px; color: #555; }
+  .nav-contact a { color: #3a9e7a; text-decoration: none; }
+
+  /* HERO */
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+    padding: 80px 48px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: #e8f7f1;
+    color: #1a7a58;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  .hero h1 {
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+    margin-bottom: 20px;
+    color: #111;
+  }
+  .hero h1 span { color: #3a9e7a; }
+  .hero p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 32px;
+  }
+  .trust-row { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .trust-item { display: flex; align-items: center; gap: 6px; font-size: 13px; color: #555; }
+  .trust-dot { width: 6px; height: 6px; border-radius: 50%; background: #3a9e7a; flex-shrink: 0; }
+
+  /* FORM CARD */
+  .form-card {
+    background: #fff;
+    border: 1px solid #c8e8d8;
+    border-radius: 16px;
+    padding: 36px 32px;
+    box-shadow: 0 4px 24px rgba(58,158,122,0.07);
+  }
+  .form-card h2 { font-size: 18px; font-weight: 600; margin-bottom: 6px; color: #111; }
+  .form-card > p { font-size: 13px; color: #555; margin-bottom: 24px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .field { margin-bottom: 14px; }
+  .field label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .field input,
+  .field textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #c8e8d8;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #f8fdfb;
+    color: #111;
+    outline: none;
+    transition: border-color 0.15s;
+  }
+  .field input:focus, .field textarea:focus {
+    border-color: #3a9e7a;
+    background: #fff;
+  }
+  .field textarea { resize: none; height: 80px; }
+  .submit-btn {
+    width: 100%;
+    padding: 13px;
+    background: #3a9e7a;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.15s;
+    margin-top: 4px;
+  }
+  .submit-btn:hover { background: #2d8a68; }
+  .disclaimer {
+    font-size: 11px;
+    color: #888;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  /* DIVIDER */
+  .divider { height: 1px; background: #d0ede3; margin: 0 48px; }
+
+  /* SERVICES */
+  .services {
+    padding: 64px 48px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .services-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #3a9e7a;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+  }
+  .services h2 { font-size: 26px; font-weight: 600; margin-bottom: 40px; color: #111; }
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .service-card {
+    border: 1px solid #d0ede3;
+    border-radius: 12px;
+    padding: 24px 20px;
+  }
+  .service-icon {
+    width: 36px;
+    height: 36px;
+    background: #e8f7f1;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    font-size: 18px;
+  }
+  .service-card h3 { font-size: 14px; font-weight: 600; margin-bottom: 8px; color: #111; }
+  .service-card p { font-size: 13px; color: #555; line-height: 1.6; }
+
+  /* FOOTER */
+  .footer {
+    background: #f4fcf8;
+    border-top: 1px solid #d0ede3;
+    padding: 28px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .footer-info { font-size: 13px; color: #555; line-height: 1.8; }
+  .footer-info strong { color: #111; font-weight: 600; }
+  .footer-logo { height: 44px; width: auto; }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .nav { padding: 12px 20px; }
+    .hero { grid-template-columns: 1fr; gap: 40px; padding: 40px 20px; }
+    .hero h1 { font-size: 28px; }
+    .services { padding: 40px 20px; }
+    .services-grid { grid-template-columns: 1fr; }
+    .footer { flex-direction: column; gap: 20px; text-align: center; padding: 24px 20px; }
+    .divider { margin: 0 20px; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <!-- LOGO: Replace the src below with your logo file path once you have a transparent PNG -->
+  <!-- <img class="nav-logo" src="mintlaw-logo.png" alt="Mint Law PC"> -->
+  <div style="font-size: 20px; font-weight: 700; color: #111;"><span style="color:#3a9e7a;">Mint</span> Law PC</div>
+  <div class="nav-contact">
+    647-888-4288 &nbsp;·&nbsp; <a href="mailto:info@mintlaw.ca">info@mintlaw.ca</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div>
+    <div class="hero-badge">Ontario Expropriation Law</div>
+    <h1>Your Land.<br>Your Rights.<br><span>Our Expertise.</span></h1>
+    <p>Mint Law is a boutique firm exclusively focused on protecting property owners, business owners, and tenants facing expropriation in Ontario. We level the playing field.</p>
+    <div class="trust-row">
+      <div class="trust-item"><div class="trust-dot"></div>Exclusively expropriation law</div>
+      <div class="trust-item"><div class="trust-dot"></div>Toronto &amp; Vaughan offices</div>
+      <div class="trust-item"><div class="trust-dot"></div>Free consultation</div>
+    </div>
+  </div>
+
+  <div class="form-card">
+    <h2>Get a free consultation</h2>
+    <p>Tell us about your situation — we'll respond within 24 hours.</p>
+
+    <!-- FORM SETUP: Sign up at formspree.io, get your form ID, and replace YOUR_FORM_ID below -->
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+      <div class="form-row">
+        <div class="field">
+          <label>First name</label>
+          <input type="text" name="first_name" placeholder="Jane" required>
+        </div>
+        <div class="field">
+          <label>Last name</label>
+          <input type="text" name="last_name" placeholder="Smith" required>
+        </div>
+      </div>
+      <div class="field">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="jane@email.com" required>
+      </div>
+      <div class="field">
+        <label>Phone</label>
+        <input type="tel" name="phone" placeholder="647-555-0100">
+      </div>
+      <div class="field">
+        <label>Property address</label>
+        <input type="text" name="property_address" placeholder="123 Main St, Toronto, ON">
+      </div>
+      <div class="field">
+        <label>Tell us about your situation</label>
+        <textarea name="message" placeholder="Briefly describe your expropriation situation..."></textarea>
+      </div>
+      <button type="submit" class="submit-btn">Request free consultation</button>
+      <p class="disclaimer">Confidential. No obligation. Typically respond same business day.</p>
+    </form>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="services">
+  <div class="services-label">What we do</div>
+  <h2>We assist at every stage of expropriation</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">📄</div>
+      <h3>Pre-expropriation negotiations</h3>
+      <p>Advising property owners from the first notice through hearings of necessity and initial offers.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">⚖️</div>
+      <h3>Fair compensation claims</h3>
+      <p>Challenging lowball Section 25 offers and fighting for full market value, disturbance damages, and business losses.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏛️</div>
+      <h3>Ontario Land Tribunal</h3>
+      <p>Representing clients in formal proceedings before the OLT when negotiations break down.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-info">
+    <strong>Toronto:</strong> 251 Jarvis St Unit 1116, Toronto ON M5B 0C3<br>
+    <strong>Vaughan:</strong> 3420 Major MacKenzie Dr W Unit 103, Vaughan ON L4H 4J6
+  </div>
+  <!-- LOGO: Same as nav — replace with your transparent PNG -->
+  <!-- <img class="footer-logo" src="mintlaw-logo.png" alt="Mint Law PC"> -->
+  <div style="font-size: 15px; font-weight: 700; color: #111;"><span style="color:#3a9e7a;">Mint</span> Law PC</div>
+</footer>
+
+</body>
+</html>
